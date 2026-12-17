@@ -1,0 +1,21 @@
+# DEVJUN
+
+Enterprise AI Transformation (AX) & SI/SM Engineering — MCP gateways, resilient LLM routing, and verifiable backend pipelines.
+
+엔터프라이즈 AI 전환(AX) 및 시스템 통합·운영(SI/SM)을 수행하는 **데브준(DEVJUN)**의 공개 기술 레퍼런스 허브입니다.
+
+## Open-Source Reference Kits
+
+- **[llm-routing-guardrails](https://github.com/DEVJUN-LAB/llm-routing-guardrails)** — Zero-dependency Python 3.11+ reference kit for tier-based multi-provider LLM fallback, circuit breaking, idle-aware SSE streaming, deterministic egress JSON/citation checks, and MCP ACI tool-budget linting.
+
+## Reference Architecture & Engineering Notes
+
+- **[Enterprise MCP & AI Agent Architecture Guide](https://devjun.net/enterprise-mcp-architecture-guide/?utm_source=github&utm_medium=profile&utm_campaign=mcp_hub)** — ACI, MCP, and A2A 3-layer separation, Stateless Streamable HTTP, Gateway/OTel/Eval guardrails, and adoption limits.
+- **[Production MCP Tool Design (ACI & Code Mode)](https://devjun.net/production-mcp-aci-code-mode-skill-md-guide/?utm_source=github&utm_medium=profile&utm_campaign=mcp_hub)** — Scenario-driven ACI tool consolidation, schema token control, and progressive `SKILL.md` disclosure.
+- **[Multi-Provider LLM Routing Gateway](https://devjun.net/multi-provider-llm-routing-gateway/?utm_source=github&utm_medium=profile&utm_campaign=mcp_hub)** — 429 burst fallback, idle vs total stream timeouts, and HTTP 200 degradation recovery.
+
+## Contact
+
+- Website: https://devjun.net
+- Email: devjun@devjun.net
+- Business Registration (KR): 207-08-96592 (데브준)
